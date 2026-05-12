@@ -1,0 +1,72 @@
+{
+  "education": [
+    {
+      "institution": "Chitkara University",
+      "degree": "B.E. Computer Science",
+      "dates": "2021 - 2025",
+      "cgpa": "9.22",
+      "description": "Focused on software engineering, algorithms, and web technologies. Graduated with honors."
+    }
+  ],
+  "experience": [
+    {
+      "company": "Nielsen",
+      "role": "Member of Technical Staff - 1",
+      "duration": "July 2025 - Current",
+      "description": "Built responsive web applications using React and TypeScript. Collaborated with design and backend teams to deliver user-facing features."
+    },
+    {
+      "company": "Nielsen",
+      "role": "Software Developer Intern",
+      "duration": "July 2024 - July 2025",
+      "description": "Lead development of interactive web experiences using Three.js and WebGL. Mentored junior developers and established coding standards."
+    }
+  ],
+  "projects": [
+    {
+      "name": "3D Portfolio Neighborhood",
+      "description": "An interactive 3D portfolio website themed as a walkable neighborhood, built with Three.js and Vite.",
+      "technologies": ["Three.js", "JavaScript", "Vite", "HTML/CSS"]
+    },
+    {
+      "name": "Task Tracker App",
+      "description": "A full-stack task management application with real-time updates and team collaboration features.",
+      "technologies": ["React", "Node.js", "PostgreSQL", "WebSockets"]
+    },
+    {
+      "name": "Weather Dashboard",
+      "description": "A responsive weather dashboard that displays forecasts and historical data with interactive charts.",
+      "technologies": ["Vue.js", "D3.js", "OpenWeather API"]
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages",
+      "items": ["JavaScript", "TypeScript", "HTML"]
+    },
+    {
+      "category": "Frameworks",
+      "items": ["React", "Next.js", "Three.js", "Node.js", "Express"]
+    },
+    {
+      "category": "Tools",
+      "items": ["Git", "Vite", "Webpack", "Docker", "Figma"]
+    }
+  ],
+  "aboutMe": {
+    "bio": "I am a passionate web developer who loves building creative, interactive experiences on the web. When I am not coding, you can find me travelling, gaming, or at the gym."
+  },
+  "contact": {
+    "email": "manavshandilya2004@gmail.com",
+    "socialLinks": [
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/manav-shandilya"
+      },
+      {
+        "platform": "LinkedIn",
+        "url": "https://linkedin.com/in/manavshandilya"
+      }
+    ]
+  }
+}
